@@ -15,6 +15,8 @@ It provides APIs for job postings, user management, and applications.
 ---
 
 ## 📂 Project Structure
+
+```bash
 Job-portal/
 │── config/
 │   └── db.js
